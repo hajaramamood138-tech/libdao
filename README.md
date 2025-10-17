@@ -1,4 +1,3 @@
-
 A decentralized autonomous organization for digital resource sharing that enables community-owned libraries with democratic governance and fair access to knowledge.
 
 ## Overview
